@@ -2,5 +2,6 @@
 #include <stdio.h>
 
 void hello() {
-	printf("Hello World!");
+	printf("Hello World!\n");
+	printf("Hei Maailma!\n");
 }
